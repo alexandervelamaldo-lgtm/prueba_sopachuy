@@ -8,6 +8,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
+    "dev:both": "concurrently -n frontend,backend -c green,blue \"npm run dev\" \"cd backend && npm run dev\"",
     "backend": "cd backend && npm run dev",
     "install-all": "npm install && cd backend && npm install",
     "electron": "electron .",
